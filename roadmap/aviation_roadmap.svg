@@ -1,0 +1,806 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2200" height="4092" viewBox="0 0 2200 4092" role="img" aria-labelledby="maptitle mapdesc">
+<title id="maptitle">Roadmap авиационной подготовки</title><desc id="mapdesc">Последовательный учебный план с общей базой и тремя параллельными направлениями: пилот, инженер-конструктор и инженер технического обслуживания. Ссылки на ресурсы кликабельны.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#8196A9"/></marker></defs>
+<style>text {font-family:Lato, "DejaVu Sans", sans-serif;} a:hover text {fill:#0D76C2;text-decoration:underline;} a:focus text {text-decoration:underline;}</style>
+<rect x="0" y="0" width="2200" height="4092" rx="0" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="2200" height="136" rx="0" fill="#152B3D" stroke="none" stroke-width="1"/>
+<text x="80" y="34" font-size="17" font-weight="700" fill="#9EBACF" text-anchor="start" letter-spacing="2">SELF-STUDY  /  AVIATION &amp; AEROSPACE ENGINEERING</text>
+<text x="80" y="88" font-size="48" font-weight="700" fill="#FFFFFF" text-anchor="start" >Авиационная подготовка: полный roadmap</text>
+<text x="81" y="118" font-size="20" font-weight="400" fill="#D6E4ED" text-anchor="start" >24 месяца  ·  3 профессиональных направления  ·  единая фундаментальная база  ·  ↗ открывает источник</text>
+<rect x="80" y="183" width="970" height="246" rx="13" fill="#F8FAFC" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="183" width="970" height="42" rx="12" fill="#E9EEF2" stroke="none" stroke-width="1"/>
+<rect x="80" y="213" width="970" height="12" rx="0" fill="#E9EEF2" stroke="none" stroke-width="1"/>
+<text x="98" y="211" font-size="23" font-weight="700" fill="#4C6276" text-anchor="start" >01 / Введение в авиацию</text>
+<text x="98" y="248" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" >•</text>
+<text x="115" y="248" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Классы ВС, планер, крыло, органы управления, шасси.</text>
+<text x="98" y="269" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" >•</text>
+<text x="115" y="269" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >4 силы, угол атаки, крен / тангаж / рыскание.</text>
+<text x="98" y="290" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" >•</text>
+<text x="115" y="290" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Кабина, этапы полёта, авиационная терминология.</text>
+<text x="98" y="317" font-size="13" font-weight="700" fill="#4C6276" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.tudelft.nl/courses/introduction-aeronautical-engineering/" xlink:href="https://ocw.tudelft.nl/courses/introduction-aeronautical-engineering/" target="_blank" class="resource">
+<text x="98" y="336" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ TU Delft — Introduction to Aeronautical Engineering</text>
+</a>
+<a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/" xlink:href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/" target="_blank" class="resource">
+<text x="98" y="356" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ NASA — Beginner’s Guide to Aeronautics</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" target="_blank" class="resource">
+<text x="98" y="376" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — Pilot’s Handbook (PHAK)</text>
+</a>
+<path d="M98 397 L1032 397" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="415" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Схема самолёта; знакомство с Cessna 172 в FlightGear.</text>
+<rect x="1150" y="183" width="970" height="246" rx="13" fill="#F8FAFC" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1150" y="183" width="970" height="42" rx="12" fill="#E9EEF2" stroke="none" stroke-width="1"/>
+<rect x="1150" y="213" width="970" height="12" rx="0" fill="#E9EEF2" stroke="none" stroke-width="1"/>
+<text x="1168" y="211" font-size="23" font-weight="700" fill="#4C6276" text-anchor="start" >02 / Математика и механика</text>
+<text x="1168" y="248" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" >•</text>
+<text x="1185" y="248" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Векторы, матрицы, ОДУ, УМФ, численные методы.</text>
+<text x="1168" y="269" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" >•</text>
+<text x="1185" y="269" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Кинематика, силы, моменты, инерция, колебания.</text>
+<text x="1168" y="290" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" >•</text>
+<text x="1185" y="290" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Системы координат, кватернионы, погрешности.</text>
+<text x="1168" y="317" font-size="13" font-weight="700" fill="#4C6276" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/" xlink:href="https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/" target="_blank" class="resource">
+<text x="1168" y="336" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.07 — Dynamics</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/" xlink:href="https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/" target="_blank" class="resource">
+<text x="1168" y="356" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT — Unified Engineering (16.01–16.04)</text>
+</a>
+<a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/" xlink:href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/" target="_blank" class="resource">
+<text x="1168" y="376" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 18.03 — Differential Equations</text>
+</a>
+<path d="M1168 397 L2102 397" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1168" y="415" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Решатель ОДУ; движение твёрдого тела на Python.</text>
+<path d="M1055 306 L1144 306" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="80" y="169" font-size="18" font-weight="700" fill="#4C6276" text-anchor="start" letter-spacing="1.2">ОБЩАЯ БАЗА  /  МЕСЯЦЫ 01–04</text>
+<path d="M1635 429 V457 H405.0 V488" fill="none" stroke="#91A3B4" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1100.0 457 V488" fill="none" stroke="#91A3B4" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1635 457 H1795.0 V488" fill="none" stroke="#91A3B4" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="80" y="493" width="650" height="67" rx="11" fill="#255D98" stroke="none" stroke-width="1"/>
+<text x="98" y="521" font-size="25" font-weight="700" fill="white" text-anchor="start" >A / ПИЛОТ</text>
+<text x="98" y="544" font-size="16" font-weight="400" fill="white" text-anchor="start" >ATPL(A)  ·  теория и подготовка к лицензированию</text>
+<rect x="775" y="493" width="650" height="67" rx="11" fill="#237A63" stroke="none" stroke-width="1"/>
+<text x="793" y="521" font-size="25" font-weight="700" fill="white" text-anchor="start" >B / АВИАЦИОННЫЙ ИНЖЕНЕР</text>
+<text x="793" y="544" font-size="16" font-weight="400" fill="white" text-anchor="start" >Aerospace Engineering  ·  проектирование и моделирование</text>
+<rect x="1470" y="493" width="650" height="67" rx="11" fill="#785393" stroke="none" stroke-width="1"/>
+<text x="1488" y="521" font-size="25" font-weight="700" fill="white" text-anchor="start" >C / ИНЖЕНЕР ТО</text>
+<text x="1488" y="544" font-size="16" font-weight="400" fill="white" text-anchor="start" >Part-66 B1.1 / B2  ·  обслуживание и авионика</text>
+<path d="M405.0 562 L405.0 594" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 562 L1100.0 594" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 562 L1795.0 594" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="571" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="587" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 05–06</text>
+<rect x="80" y="598" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="598" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="628" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="626" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P1 / Принципы полёта · 081</text>
+<text x="98" y="663" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="663" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Подъёмная сила, сопротивление, сваливание.</text>
+<text x="98" y="684" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="684" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Механизация крыла, перегрузки, устойчивость.</text>
+<text x="98" y="705" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="705" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >V-скорости, ограничения и режимы полёта.</text>
+<text x="98" y="732" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" target="_blank" class="resource">
+<text x="98" y="751" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA PHAK — Aerodynamics / Principles of Flight</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="771" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — ATPL Learning Objectives (081)</text>
+</a>
+<path d="M98 833 L712 833" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="851" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Объяснить зависимость L и D от угла атаки и скорости.</text>
+<rect x="775" y="598" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="598" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="628" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="626" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >03 / Гидрогазодинамика и аэродинамика</text>
+<text x="793" y="663" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="663" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Бернулли, Эйлер, Навье–Стокс, Re, Ma.</text>
+<text x="793" y="684" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="684" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Пограничный слой, профили, крылья, поляры.</text>
+<text x="793" y="705" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="705" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Сжимаемость, скачки уплотнения, сопла.</text>
+<text x="793" y="732" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/" xlink:href="https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/" target="_blank" class="resource">
+<text x="793" y="751" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.100 — Aerodynamics</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/pages/fluid-mechanics/" xlink:href="https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/pages/fluid-mechanics/" target="_blank" class="resource">
+<text x="793" y="771" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT Unified — Fluid Mechanics</text>
+</a>
+<text x="793" y="791" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Anderson — Fundamentals of Aerodynamics</text>
+<path d="M793 833 L1407 833" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="851" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: XFOIL: поляры NACA; сравнение профилей и Re.</text>
+<rect x="1470" y="598" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="598" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="628" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="626" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M1 / Основы физики и аэродинамики</text>
+<text x="1488" y="663" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="663" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Part-66 M1, M2, M8: математика, физика.</text>
+<text x="1488" y="684" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="684" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Силы, давление, газовые законы, аэродинамика.</text>
+<text x="1488" y="705" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="705" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Чертежи, измерения, единицы и допуски.</text>
+<text x="1488" y="732" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="751" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — Appendix I, M1 / M2 / M8</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="771" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — General</text>
+</a>
+<path d="M1488 833 L2102 833" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="851" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Учебные задачи и чтение технических чертежей.</text>
+<path d="M405.0 867 L405.0 894" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 867 L1100.0 894" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 867 L1795.0 894" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="871" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="887" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 07–08</text>
+<rect x="80" y="898" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="898" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="928" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="926" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P2 / Самолёт и системы · 021</text>
+<text x="98" y="963" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="963" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Планер, шасси, управление, гидравлика.</text>
+<text x="98" y="984" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="984" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Пневматика, электроснабжение, топливо.</text>
+<text x="98" y="1005" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1005" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Герметизация, обледенение, пожарная защита.</text>
+<text x="98" y="1032" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" target="_blank" class="resource">
+<text x="98" y="1051" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA PHAK — Aircraft Systems</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="98" y="1071" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — Airframe</text>
+</a>
+<text x="98" y="1091" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Moir &amp; Seabridge — Aircraft Systems</text>
+<path d="M98 1133 L712 1133" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="1151" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Схемы систем поршневого и транспортного самолёта.</text>
+<rect x="775" y="898" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="898" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="928" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="926" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >04 / Материалы, конструкции и прочность</text>
+<text x="793" y="963" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="963" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Напряжения, изгиб, кручение, устойчивость.</text>
+<text x="793" y="984" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="984" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Лонжероны, обшивка, композиты, усталость.</text>
+<text x="793" y="1005" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1005" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Трещины, аэроупругость, флаттер, FEM.</text>
+<text x="793" y="1032" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.tudelft.nl/courses/introduction-aerospace-structures-materials/" xlink:href="https://ocw.tudelft.nl/courses/introduction-aerospace-structures-materials/" target="_blank" class="resource">
+<text x="793" y="1051" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ TU Delft — Structures and Materials</text>
+</a>
+<a href="https://ocw.tudelft.nl/courses/aerospace-mechanics-of-materials/" xlink:href="https://ocw.tudelft.nl/courses/aerospace-mechanics-of-materials/" target="_blank" class="resource">
+<text x="793" y="1071" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ TU Delft — Aerospace Mechanics of Materials</text>
+</a>
+<text x="793" y="1091" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Megson — Aircraft Structures</text>
+<path d="M793 1133 L1407 1133" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="1151" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: FreeCAD + CalculiX: расчёт модельного лонжерона.</text>
+<rect x="1470" y="898" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="898" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="928" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="926" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M2 / Материалы и практика · M6, M7</text>
+<text x="1488" y="963" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="963" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Сплавы, композиты, крепёж, коррозия.</text>
+<text x="1488" y="984" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="984" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Инструменты, допуски, соединения, инспекции.</text>
+<text x="1488" y="1005" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1005" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Принципы дефектоскопии, документация, ремонт.</text>
+<text x="1488" y="1032" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="1051" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — General / Airframe</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="1071" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — M6 / M7</text>
+</a>
+<path d="M1488 1133 L2102 1133" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="1151" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Чтение чертежей и учебные стенды; не реальные ВС.</text>
+<path d="M405.0 1167 L405.0 1194" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 1167 L1100.0 1194" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 1167 L1795.0 1194" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="1171" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="1187" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 09–10</text>
+<rect x="80" y="1198" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="1198" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="1228" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="1226" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P3 / Двигатели и энергетика · 021</text>
+<text x="98" y="1263" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1263" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Поршневые, турбинные двигатели, винты.</text>
+<text x="98" y="1284" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1284" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Тяга, расход, рабочие пределы, индикация.</text>
+<text x="98" y="1305" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1305" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Топливо, масло, запуск, FADEC, отказы.</text>
+<text x="98" y="1332" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="98" y="1351" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — Powerplant</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="1371" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Aircraft General Knowledge (021)</text>
+</a>
+<text x="98" y="1391" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Rolls-Royce — The Jet Engine</text>
+<path d="M98 1433 L712 1433" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="1451" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Нарисовать цикл и схему двухконтурного ГТД.</text>
+<rect x="775" y="1198" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="1198" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="1228" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="1226" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >05 / Термодинамика и двигатели</text>
+<text x="793" y="1263" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1263" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Законы термодинамики, энтальпия, энтропия.</text>
+<text x="793" y="1284" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1284" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Циклы Брайтона / Отто, теплообмен, горение.</text>
+<text x="793" y="1305" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1305" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Компрессор, турбина, сопло, тяга, КПД, TSFC.</text>
+<text x="793" y="1332" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/pages/thermo-propulsion/" xlink:href="https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/pages/thermo-propulsion/" target="_blank" class="resource">
+<text x="793" y="1351" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT Unified — Thermodynamics &amp; Propulsion</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/" xlink:href="https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/" target="_blank" class="resource">
+<text x="793" y="1371" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.50 — Introduction to Propulsion</text>
+</a>
+<text x="793" y="1391" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Farokhi — Aircraft Propulsion</text>
+<path d="M793 1433 L1407 1433" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="1451" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Модель цикла ГТД и параметрическое исследование.</text>
+<rect x="1470" y="1198" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="1198" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="1228" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="1226" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M3 / Силовые установки · M14–M17</text>
+<text x="1488" y="1263" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1263" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B1.1: M15 газотурбинные, M17 винты.</text>
+<text x="1488" y="1284" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1284" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B2: M14 основы силовых установок.</text>
+<text x="1488" y="1305" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1305" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >M16 поршневые — дополнительно, для B1.2.</text>
+<text x="1488" y="1332" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="1351" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — Powerplant</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="1371" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — M14–M17</text>
+</a>
+<path d="M1488 1433 L2102 1433" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="1451" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Разбор устройства, диагностики и ограничений на стенде.</text>
+<path d="M405.0 1467 L405.0 1494" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 1467 L1100.0 1494" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 1467 L1795.0 1494" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="1471" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="1487" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 11–12</text>
+<rect x="80" y="1498" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="1498" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="1528" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="1526" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P4 / Масса и лётные характеристики</text>
+<text x="98" y="1563" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1563" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >031 Mass &amp; Balance: масса, центровка, моменты.</text>
+<text x="98" y="1584" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1584" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >032 Performance: взлёт, посадка, набор, крейсер.</text>
+<text x="98" y="1605" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1605" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >033 Flight Planning: топливо, запас, маршрут.</text>
+<text x="98" y="1632" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://books.open.tudelft.nl/home/catalog/book/235" xlink:href="https://books.open.tudelft.nl/home/catalog/book/235" target="_blank" class="resource">
+<text x="98" y="1651" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ TU Delft — Elements of Airplane Performance</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" target="_blank" class="resource">
+<text x="98" y="1671" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA PHAK — Weight &amp; Balance / Performance</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="1691" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Learning Objectives 031/032/033</text>
+</a>
+<path d="M98 1733 L712 1733" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="1751" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Учебный расчёт по таблицам POH/AFM.</text>
+<rect x="775" y="1498" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="1498" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="1528" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="1526" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >06 / Лётные характеристики</text>
+<text x="793" y="1563" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1563" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >ISA, потребная тяга и мощность, поляра.</text>
+<text x="793" y="1584" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1584" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Дальность, продолжительность, набор, планирование.</text>
+<text x="793" y="1605" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1605" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Масса, центровка, взлёт/посадка, диаграмма V–n.</text>
+<text x="793" y="1632" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://books.open.tudelft.nl/home/catalog/book/235" xlink:href="https://books.open.tudelft.nl/home/catalog/book/235" target="_blank" class="resource">
+<text x="793" y="1651" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ TU Delft — Elements of Airplane Performance</text>
+</a>
+<a href="https://ocw.tudelft.nl/courses/introduction-aerospace-engineering/" xlink:href="https://ocw.tudelft.nl/courses/introduction-aerospace-engineering/" target="_blank" class="resource">
+<text x="793" y="1671" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ TU Delft — Introduction to Aerospace Engineering I</text>
+</a>
+<text x="793" y="1691" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Anderson — Aircraft Performance and Design</text>
+<path d="M793 1733 L1407 1733" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="1751" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Калькулятор ISA, центровки и характеристик.</text>
+<rect x="1470" y="1498" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="1498" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="1528" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="1526" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M4 / Планер и системы · M11 / M13</text>
+<text x="1488" y="1563" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1563" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B1.1: конструкция и механические системы.</text>
+<text x="1488" y="1584" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1584" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B2: конструкция, электрические и бортовые системы.</text>
+<text x="1488" y="1605" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1605" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Шасси, гидравлика, топливо, ECS, управление.</text>
+<text x="1488" y="1632" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="1651" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — M11 / M13</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="1671" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — Airframe</text>
+</a>
+<text x="1488" y="1691" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Moir &amp; Seabridge — Aircraft Systems</text>
+<path d="M1488 1733 L2102 1733" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="1751" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Функциональные схемы; поиск компонентов в IPC.</text>
+<path d="M405.0 1767 L405.0 1794" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 1767 L1100.0 1794" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 1767 L1795.0 1794" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="1771" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="1787" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 13–14</text>
+<rect x="80" y="1798" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="1798" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="1828" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="1826" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P5 / Авиационная метеорология · 050</text>
+<text x="98" y="1863" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1863" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >ISA, давление, облака, фронты, ветер.</text>
+<text x="98" y="1884" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1884" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Грозы, обледенение, турбулентность, wind shear.</text>
+<text x="98" y="1905" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="1905" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >METAR, TAF, SIGMET, карты погоды.</text>
+<text x="98" y="1932" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" class="resource">
+<text x="98" y="1951" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — Aviation Weather Handbook</text>
+</a>
+<a href="https://aviationweather.gov/" xlink:href="https://aviationweather.gov/" target="_blank" class="resource">
+<text x="98" y="1971" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ Aviation Weather Center — данные</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="1991" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Meteorology (050)</text>
+</a>
+<path d="M98 2033 L712 2033" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="2051" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Расшифровка METAR/TAF, учебная оценка погоды.</text>
+<rect x="775" y="1798" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="1798" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="1828" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="1826" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >07 / Метеорология и навигация</text>
+<text x="793" y="1863" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1863" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Атмосферные процессы, модели ветра, погода.</text>
+<text x="793" y="1884" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1884" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Геодезия, ортодромия, ветровой треугольник.</text>
+<text x="793" y="1905" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="1905" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >GNSS, INS, ошибки, координаты NED/ECEF.</text>
+<text x="793" y="1932" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" class="resource">
+<text x="793" y="1951" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — Aviation Weather Handbook</text>
+</a>
+<a href="https://aviationweather.gov/data/api/" xlink:href="https://aviationweather.gov/data/api/" target="_blank" class="resource">
+<text x="793" y="1971" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ Aviation Weather — API</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/" xlink:href="https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/" target="_blank" class="resource">
+<text x="793" y="1991" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.07 — Dynamics (inertial navigation)</text>
+</a>
+<path d="M793 2033 L1407 2033" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="2051" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Парсер METAR/TAF и визуализация ветра/маршрута.</text>
+<rect x="1470" y="1798" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="1798" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="1828" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="1826" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M5 / Электротехника · M3</text>
+<text x="1488" y="1863" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1863" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >DC/AC, цепи, законы Кирхгофа, RLC.</text>
+<text x="1488" y="1884" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1884" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Генераторы, аккумуляторы, электродвигатели.</text>
+<text x="1488" y="1905" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="1905" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Распределение питания, защита, измерения.</text>
+<text x="1488" y="1932" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="1951" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — General / Airframe</text>
+</a>
+<a href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" xlink:href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" target="_blank" class="resource">
+<text x="1488" y="1971" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 6.002 — Circuits and Electronics</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="1991" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — M3</text>
+</a>
+<path d="M1488 2033 L2102 2033" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="2051" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Безопасные низковольтные учебные цепи и измерения.</text>
+<path d="M405.0 2067 L405.0 2094" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 2067 L1100.0 2094" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 2067 L1795.0 2094" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="2071" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="2087" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 15–16</text>
+<rect x="80" y="2098" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="2098" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="2128" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="2126" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P6 / Навигация · 061 / 062</text>
+<text x="98" y="2163" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2163" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >061: карты, курс, магнитное склонение, счисление.</text>
+<text x="98" y="2184" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2184" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >IAS/CAS/TAS/GS, высота, ветер, время.</text>
+<text x="98" y="2205" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2205" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >062: VOR, DME, ILS, GNSS, RNAV/RNP.</text>
+<text x="98" y="2232" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak" target="_blank" class="resource">
+<text x="98" y="2251" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA PHAK — Navigation</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" class="resource">
+<text x="98" y="2271" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — Instrument Flying Handbook</text>
+</a>
+<a href="https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/" xlink:href="https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/" target="_blank" class="resource">
+<text x="98" y="2291" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ Little Navmap — руководство</text>
+</a>
+<path d="M98 2333 L712 2333" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="2351" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Построить виртуальный маршрут и расчёт ветра.</text>
+<rect x="775" y="2098" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="2098" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="2128" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="2126" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >08 / Приборы, воздушное движение, IFR</text>
+<text x="793" y="2163" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2163" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Pitot-static, гироскопы, AHRS, PFD/ND, FMS.</text>
+<text x="793" y="2184" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2184" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >VOR/DME/ILS, GNSS, ADS-B, TCAS, TAWS.</text>
+<text x="793" y="2205" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2205" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >VFR/IFR, AIP, NOTAM, SID/STAR, PBN.</text>
+<text x="793" y="2232" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" class="resource">
+<text x="793" y="2251" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — Instrument Flying / Procedures Handbooks</text>
+</a>
+<a href="https://www.eurocontrol.int/service/european-ais-database" xlink:href="https://www.eurocontrol.int/service/european-ais-database" target="_blank" class="resource">
+<text x="793" y="2271" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EUROCONTROL — European AIS Database</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="793" y="2291" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Instrumentation / Navigation</text>
+</a>
+<path d="M793 2333 L1407 2333" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="2351" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Учебный PFD и интерпретация аэронавигационных карт.</text>
+<rect x="1470" y="2098" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="2098" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="2128" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="2126" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M6 / Электроника и цифровые системы</text>
+<text x="1488" y="2163" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2163" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >M4: полупроводники, усилители, схемы.</text>
+<text x="1488" y="2184" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2184" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >M5: цифровая логика, АЦП/ЦАП, вычислители.</text>
+<text x="1488" y="2205" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2205" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Шины ARINC, датчики, EMC, резервирование.</text>
+<text x="1488" y="2232" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" xlink:href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" target="_blank" class="resource">
+<text x="1488" y="2251" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 6.002 — Circuits and Electronics</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="2271" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — M4 / M5</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="2291" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — General / Airframe</text>
+</a>
+<path d="M1488 2333 L2102 2333" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="2351" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: KiCad, симуляция логики, стенд с микроконтроллером.</text>
+<path d="M405.0 2367 L405.0 2394" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 2367 L1100.0 2394" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 2367 L1795.0 2394" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="2371" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="2387" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 17–18</text>
+<rect x="80" y="2398" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="2398" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="2428" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="2426" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P7 / Приборы и приборный полёт · 022</text>
+<text x="98" y="2463" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2463" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Аэрометрические, гироскопические приборы.</text>
+<text x="98" y="2484" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2484" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >PFD, ND, FMS, TCAS, TAWS, EICAS/ECAM.</text>
+<text x="98" y="2505" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2505" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Погрешности, отказы, интерпретация индикации.</text>
+<text x="98" y="2532" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" class="resource">
+<text x="98" y="2551" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — Instrument Flying Handbook</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="2571" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Instrumentation (022)</text>
+</a>
+<a href="https://www.flightgear.org/" xlink:href="https://www.flightgear.org/" target="_blank" class="resource">
+<text x="98" y="2591" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FlightGear — симулятор</text>
+</a>
+<path d="M98 2633 L712 2633" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="2651" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Виртуальная кабина: распознавание приборов и отказов.</text>
+<rect x="775" y="2398" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="2398" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="2428" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="2426" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >09 / Динамика полёта и устойчивость</text>
+<text x="793" y="2463" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2463" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Уравнения Ньютона–Эйлера, 6 DOF, trim.</text>
+<text x="793" y="2484" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2484" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Линеаризация, производные, собственные числа.</text>
+<text x="793" y="2505" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2505" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Phugoid, short period, Dutch roll, spiral mode.</text>
+<text x="793" y="2532" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/16-61-aerospace-dynamics-spring-2003/" xlink:href="https://ocw.mit.edu/courses/16-61-aerospace-dynamics-spring-2003/" target="_blank" class="resource">
+<text x="793" y="2551" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.61 — Aerospace Dynamics</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/" xlink:href="https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/" target="_blank" class="resource">
+<text x="793" y="2571" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.333 — Aircraft Stability and Control</text>
+</a>
+<text x="793" y="2591" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Nelson — Flight Stability and Automatic Control</text>
+<path d="M793 2633 L1407 2633" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="2651" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Собственный 6-DOF решатель; проверка по JSBSim.</text>
+<rect x="1470" y="2398" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="2398" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="2428" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="2426" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M7 / Авионика и диагностика · M13</text>
+<text x="1488" y="2463" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2463" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B2: приборы, навигация, связь, FMS, автопилот.</text>
+<text x="1488" y="2484" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2484" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >BITE, шины данных, схемы, поиск неисправностей.</text>
+<text x="1488" y="2505" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2505" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >WDM, TSM/FIM, AMM; контроль конфигурации.</text>
+<text x="1488" y="2532" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="2551" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — M13</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="2571" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — Airframe</text>
+</a>
+<text x="1488" y="2591" font-size="17" font-weight="400" fill="#41566B" text-anchor="start" >· Moir et al. — Civil Avionics Systems</text>
+<path d="M1488 2633 L2102 2633" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="2651" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Имитация неисправностей на учебном стенде.</text>
+<path d="M405.0 2667 L405.0 2694" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 2667 L1100.0 2694" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 2667 L1795.0 2694" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="2671" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="2687" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 19–20</text>
+<rect x="80" y="2698" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="2698" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="2728" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="2726" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P8 / Законодательство и радиообмен</text>
+<text x="98" y="2763" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2763" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >010 Air Law: лицензии, правила, воздушное пространство.</text>
+<text x="98" y="2784" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2784" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >090 Communications: фразеология, readback.</text>
+<text x="98" y="2805" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="2805" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >AIP/NOTAM, ATC, VFR/IFR, стандартные процедуры.</text>
+<text x="98" y="2832" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="2851" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Aircrew / Part-FCL</text>
+</a>
+<a href="https://www.caa.co.uk/data-and-publications/publications/documents/content/cap-413/" xlink:href="https://www.caa.co.uk/data-and-publications/publications/documents/content/cap-413/" target="_blank" class="resource">
+<text x="98" y="2871" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ UK CAA — CAP 413 (радиообмен)</text>
+</a>
+<a href="https://www.eurocontrol.int/service/european-ais-database" xlink:href="https://www.eurocontrol.int/service/european-ais-database" target="_blank" class="resource">
+<text x="98" y="2891" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EUROCONTROL — EAD</text>
+</a>
+<path d="M98 2933 L712 2933" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="2951" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Тренировка радиообмена; правила своего региона.</text>
+<rect x="775" y="2698" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="2698" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="2728" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="2726" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >10 / Электроника, авионика, управление</text>
+<text x="793" y="2763" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2763" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Цепи, цифровая техника, IMU, сигналы.</text>
+<text x="793" y="2784" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2784" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >PID, Боде, устойчивость, state space, LQR.</text>
+<text x="793" y="2805" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="2805" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Оценивание, фильтр Калмана, FBW, автопилот.</text>
+<text x="793" y="2832" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" xlink:href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" target="_blank" class="resource">
+<text x="793" y="2851" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 6.002 — Circuits and Electronics</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/" xlink:href="https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/" target="_blank" class="resource">
+<text x="793" y="2871" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.30 — Feedback Control Systems</text>
+</a>
+<a href="https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/" xlink:href="https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/" target="_blank" class="resource">
+<text x="793" y="2891" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.30 — Estimation and Control</text>
+</a>
+<path d="M793 2933 L1407 2933" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="2951" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: ESP32/IMU: учебный авиагоризонт; автопилот в модели.</text>
+<rect x="1470" y="2698" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="2698" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="2728" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="2726" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M8 / Документы, человеческий фактор</text>
+<text x="1488" y="2763" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2763" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >M9: усталость, ошибки, human factors, SMS.</text>
+<text x="1488" y="2784" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2784" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >M10: Part-66, Part-145, Part-147, Part-M/CAMO.</text>
+<text x="1488" y="2805" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="2805" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >AMM, IPC, SRM, WDM, AD, SB, записи о ТО.</text>
+<text x="1488" y="2832" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="2851" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Continuing Airworthiness / Appendix I</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="2871" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA AMT — General</text>
+</a>
+<a href="https://skybrary.aero/" xlink:href="https://skybrary.aero/" target="_blank" class="resource">
+<text x="1488" y="2891" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ SKYbrary — Human Factors / Safety</text>
+</a>
+<path d="M1488 2933 L2102 2933" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="2951" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Разбор учебного случая и прослеживаемости работ.</text>
+<path d="M405.0 2967 L405.0 2994" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 2967 L1100.0 2994" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 2967 L1795.0 2994" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="2971" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="2987" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 21–22</text>
+<rect x="80" y="2998" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="2998" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="3028" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="3026" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P9 / Эксплуатация и человек</text>
+<text x="98" y="3063" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="3063" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >070 Operational Procedures: SOP, TEM, CRM.</text>
+<text x="98" y="3084" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="3084" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >040 Human Performance: физиология, стресс, усталость.</text>
+<text x="98" y="3105" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="3105" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Ситуационная осведомлённость и принятие решений.</text>
+<text x="98" y="3132" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" class="resource">
+<text x="98" y="3151" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — PHAK / Airplane Flying Handbook</text>
+</a>
+<a href="https://skybrary.aero/" xlink:href="https://skybrary.aero/" target="_blank" class="resource">
+<text x="98" y="3171" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ SKYbrary — Human Factors / CRM</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank" class="resource">
+<text x="98" y="3191" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — 040 / 070 / Area 100 KSA</text>
+</a>
+<path d="M98 3233 L712 3233" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="3251" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Разбор сценариев и отчётов расследований.</text>
+<rect x="775" y="2998" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="2998" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="3028" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="3026" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >11 / CFD, FEM и оптимизация</text>
+<text x="793" y="3063" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="3063" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >FDM/FVM/FEM, сетки, устойчивость, сходимость.</text>
+<text x="793" y="3084" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="3084" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >RANS, модели турбулентности, чувствительность.</text>
+<text x="793" y="3105" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="3105" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >CAD, аэродинамическая оптимизация, V&amp;V.</text>
+<text x="793" y="3132" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/" xlink:href="https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/" target="_blank" class="resource">
+<text x="793" y="3151" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 2.29 — Numerical Fluid Mechanics</text>
+</a>
+<a href="https://su2code.github.io/tutorials/home/" xlink:href="https://su2code.github.io/tutorials/home/" target="_blank" class="resource">
+<text x="793" y="3171" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ SU2 — Tutorials</text>
+</a>
+<a href="https://www.nasa.gov/nasa-turbulence-modeling-resource/" xlink:href="https://www.nasa.gov/nasa-turbulence-modeling-resource/" target="_blank" class="resource">
+<text x="793" y="3191" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ NASA — Turbulence Modeling Resource</text>
+</a>
+<path d="M793 3233 L1407 3233" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="3251" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: NACA 0012: сеточная сходимость и сверка с данными.</text>
+<rect x="1470" y="2998" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="2998" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="3028" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="3026" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M9 / Интеграция B1.1 / B2</text>
+<text x="1488" y="3063" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="3063" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B1.1: планер, двигатель, механика, электрика.</text>
+<text x="1488" y="3084" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="3084" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >B2: авионика, электроника и электрические системы.</text>
+<text x="1488" y="3105" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="3105" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Уровни знаний по Appendix I; экзаменационные модули.</text>
+<text x="1488" y="3132" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="3151" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA Part-66 — перечень модулей по категориям</text>
+</a>
+<a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" xlink:href="https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft" target="_blank" class="resource">
+<text x="1488" y="3171" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ FAA — AMT Handbooks (все три тома)</text>
+</a>
+<path d="M1488 3233 L2102 3233" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="3251" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Проверить пробелы по официальной матрице требований.</text>
+<path d="M405.0 3267 L405.0 3294" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1100.0 3267 L1100.0 3294" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M1795.0 3267 L1795.0 3294" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1025.0" y="3271" width="150" height="22" rx="5" fill="#F3F6F8" stroke="none" stroke-width="1"/>
+<text x="1100.0" y="3287" font-size="13" font-weight="700" fill="#536B7D" text-anchor="middle" letter-spacing=".7">МЕСЯЦЫ 23–24</text>
+<rect x="80" y="3298" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="80" y="3298" width="650" height="42" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<rect x="80" y="3328" width="650" height="12" rx="0" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="98" y="3326" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >P10 / Полная теория ATPL(A)</text>
+<text x="98" y="3363" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="3363" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Свести все 13 предметов и Area 100 KSA.</text>
+<text x="98" y="3384" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="3384" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Систематизация, тренировочные экзамены, ошибки.</text>
+<text x="98" y="3405" font-size="18" font-weight="700" fill="#255D98" text-anchor="start" >•</text>
+<text x="115" y="3405" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Изучение правил и процедур актуальной юрисдикции.</text>
+<text x="98" y="3432" font-size="13" font-weight="700" fill="#255D98" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/domains/aircrew-and-medical/european-central-question-bank-ecqb" xlink:href="https://www.easa.europa.eu/en/domains/aircrew-and-medical/european-central-question-bank-ecqb" target="_blank" class="resource">
+<text x="98" y="3451" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — ECQB / Learning Objectives</text>
+</a>
+<a href="https://www.bristol.gs/" xlink:href="https://www.bristol.gs/" target="_blank" class="resource">
+<text x="98" y="3471" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ Bristol Groundschool — ATPL Theory (платно)</text>
+</a>
+<a href="https://www.aviationexam.com/" xlink:href="https://www.aviationexam.com/" target="_blank" class="resource">
+<text x="98" y="3491" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ Aviationexam — тренировочная база (платно)</text>
+</a>
+<path d="M98 3533 L712 3533" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="98" y="3551" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Контроль всех целей обучения; не официальный экзамен.</text>
+<rect x="775" y="3298" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="775" y="3298" width="650" height="42" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<rect x="775" y="3328" width="650" height="12" rx="0" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="793" y="3326" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >12 / Безопасность и проектирование</text>
+<text x="793" y="3363" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="3363" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Требования, компоновка, интеграция, испытания.</text>
+<text x="793" y="3384" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="3384" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >FMEA, FTA, FHA, надёжность, жизненный цикл.</text>
+<text x="793" y="3405" font-size="18" font-weight="700" fill="#237A63" text-anchor="start" >•</text>
+<text x="810" y="3405" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >CS-23/25, Part-21, DO-178C/254, ARP4754B/4761A.</text>
+<text x="793" y="3432" font-size="13" font-weight="700" fill="#237A63" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/" xlink:href="https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/" target="_blank" class="resource">
+<text x="793" y="3451" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT 16.885J — Aircraft Systems Engineering</text>
+</a>
+<a href="https://www.nasa.gov/reference/systems-engineering-handbook/" xlink:href="https://www.nasa.gov/reference/systems-engineering-handbook/" target="_blank" class="resource">
+<text x="793" y="3471" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ NASA — Systems Engineering Handbook</text>
+</a>
+<a href="https://www.nasa.gov/software/openvsp-ground-school/" xlink:href="https://www.nasa.gov/software/openvsp-ground-school/" target="_blank" class="resource">
+<text x="793" y="3491" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ NASA — OpenVSP Ground School</text>
+</a>
+<path d="M793 3533 L1407 3533" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="793" y="3551" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: Интеграция модели самолёта и отчёт о валидации.</text>
+<rect x="1470" y="3298" width="650" height="267" rx="13" fill="#FFFFFF" stroke="#CCD7E0" stroke-width="1.6"/>
+<rect x="1470" y="3298" width="650" height="42" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<rect x="1470" y="3328" width="650" height="12" rx="0" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1488" y="3326" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >M10 / Лётная годность и профессиональный путь</text>
+<text x="1488" y="3363" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="3363" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Контроль документации, конфигурации, качества.</text>
+<text x="1488" y="3384" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="3384" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Безопасность, инспекции, диагностика, надёжность.</text>
+<text x="1488" y="3405" font-size="18" font-weight="700" fill="#785393" text-anchor="start" >•</text>
+<text x="1505" y="3405" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >Экзамены, подтверждённый опыт, типовая подготовка.</text>
+<text x="1488" y="3432" font-size="13" font-weight="700" fill="#785393" text-anchor="start" letter-spacing="1.3">ИСТОЧНИКИ</text>
+<a href="https://www.easa.europa.eu/en/the-agency/faqs/get-part-66-licence" xlink:href="https://www.easa.europa.eu/en/the-agency/faqs/get-part-66-licence" target="_blank" class="resource">
+<text x="1488" y="3451" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Get a Part-66 licence</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank" class="resource">
+<text x="1488" y="3471" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Continuing Airworthiness</text>
+</a>
+<a href="https://skybrary.aero/" xlink:href="https://skybrary.aero/" target="_blank" class="resource">
+<text x="1488" y="3491" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ SKYbrary — Safety</text>
+</a>
+<path d="M1488 3533 L2102 3533" fill="none" stroke="#E1E8EE" stroke-width="1"/>
+<text x="1488" y="3551" font-size="17" font-weight="500" fill="#43586B" text-anchor="start" >Практика: План получения лицензии и обучения в организации ТО.</text>
+<path d="M405.0 3568 L405.0 3595" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="80" y="3600" width="650" height="170" rx="12" fill="#E4EFFC" stroke="none" stroke-width="1"/>
+<text x="97" y="3629" font-size="23" font-weight="700" fill="#255D98" text-anchor="start" >Профессиональная лётная подготовка</text>
+<text x="98" y="3655" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• Class 1 — проверить в начале пути.</text>
+<text x="98" y="3677" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• ATO: интегрированный или модульный маршрут.</text>
+<text x="98" y="3699" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• CPL/IR, MCC и другие требования; ATPL после опыта.</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank">
+<text x="98" y="3750" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Aircrew / Part-FCL / Part-MED</text>
+</a>
+<path d="M1100.0 3568 L1100.0 3595" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="775" y="3600" width="650" height="170" rx="12" fill="#E6F3EE" stroke="none" stroke-width="1"/>
+<text x="792" y="3629" font-size="23" font-weight="700" fill="#237A63" text-anchor="start" >Инженерная специализация</text>
+<text x="793" y="3655" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• Flight Dynamics / GNC / Flight Control</text>
+<text x="793" y="3677" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• CFD / Structures / Propulsion / Avionics</text>
+<text x="793" y="3699" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• Портфолио, профильное обучение, стажировка.</text>
+<a href="https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/" xlink:href="https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/" target="_blank">
+<text x="793" y="3750" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ MIT — Aerospace Engineering curriculum</text>
+</a>
+<path d="M1795.0 3568 L1795.0 3595" fill="none" stroke="#91A3B4" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="1470" y="3600" width="650" height="170" rx="12" fill="#F3E9F9" stroke="none" stroke-width="1"/>
+<text x="1487" y="3629" font-size="23" font-weight="700" fill="#785393" text-anchor="start" >Техническая квалификация</text>
+<text x="1488" y="3655" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• B1.1 — турбинные самолёты; B2 — авионика.</text>
+<text x="1488" y="3677" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• Экзамены, опыт, лицензия и допуски по типу.</text>
+<text x="1488" y="3699" font-size="18" font-weight="400" fill="#273B4A" text-anchor="start" >• Самостоятельная теория не даёт права на работы.</text>
+<a href="https://www.easa.europa.eu/en/the-agency/faqs/get-part-66-licence" xlink:href="https://www.easa.europa.eu/en/the-agency/faqs/get-part-66-licence" target="_blank">
+<text x="1488" y="3750" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Get a Part-66 licence</text>
+</a>
+<rect x="80" y="3796" width="2040" height="188" rx="12" fill="#E7EDF2" stroke="#CCD7E0" stroke-width="1.4"/>
+<text x="100" y="3826" font-size="18" font-weight="700" fill="#37556D" text-anchor="start" letter-spacing=".6">ПАРАЛЛЕЛЬНО НА ВСЕХ ЭТАПАХ  /  16 ЧАСОВ В НЕДЕЛЮ — ОРИЕНТИР, НЕ НОРМАТИВ</text>
+<text x="100" y="3857" font-size="21" font-weight="700" fill="#18394F" text-anchor="start" >Авиационный английский</text>
+<text x="100" y="3882" font-size="17" font-weight="400" fill="#30495D" text-anchor="start" >Терминология, документация, радиообмен.</text>
+<text x="100" y="3904" font-size="17" font-weight="400" fill="#30495D" text-anchor="start" >ICAO Level 4+ — там, где требуется.</text>
+<a href="https://www.icao.int/operational-safety/language-proficency" xlink:href="https://www.icao.int/operational-safety/language-proficency" target="_blank">
+<text x="100" y="3929" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ ICAO — Language Proficiency</text>
+</a>
+<a href="https://www.caa.co.uk/data-and-publications/publications/documents/content/cap-413/" xlink:href="https://www.caa.co.uk/data-and-publications/publications/documents/content/cap-413/" target="_blank">
+<text x="100" y="3950" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ CAP 413 — Radiotelephony Manual</text>
+</a>
+<path d="M765 3839 L765 3964" fill="none" stroke="#B8C7D3" stroke-width="1"/>
+<text x="780" y="3857" font-size="21" font-weight="700" fill="#18394F" text-anchor="start" >Практика и портфолио</text>
+<text x="780" y="3882" font-size="17" font-weight="400" fill="#30495D" text-anchor="start" >FlightGear + JSBSim; Python/C++; CAD/CFD.</text>
+<text x="780" y="3904" font-size="17" font-weight="400" fill="#30495D" text-anchor="start" >Проект: Aircraft Engineering Laboratory.</text>
+<a href="https://jsbsim-team.github.io/jsbsim-reference-manual/" xlink:href="https://jsbsim-team.github.io/jsbsim-reference-manual/" target="_blank">
+<text x="780" y="3929" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ JSBSim — Reference Manual</text>
+</a>
+<a href="https://www.nasa.gov/software/openvsp-ground-school/" xlink:href="https://www.nasa.gov/software/openvsp-ground-school/" target="_blank">
+<text x="780" y="3950" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ NASA — OpenVSP Ground School</text>
+</a>
+<path d="M1445 3839 L1445 3964" fill="none" stroke="#B8C7D3" stroke-width="1"/>
+<text x="1460" y="3857" font-size="21" font-weight="700" fill="#18394F" text-anchor="start" >Контроль знаний и безопасность</text>
+<text x="1460" y="3882" font-size="17" font-weight="400" fill="#30495D" text-anchor="start" >Конспект → задачи → модель → верификация.</text>
+<text x="1460" y="3904" font-size="17" font-weight="400" fill="#30495D" text-anchor="start" >Проверять официальные требования и редакции.</text>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew" target="_blank">
+<text x="1460" y="3929" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — ATPL syllabus / Aircrew</text>
+</a>
+<a href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" xlink:href="https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-573" target="_blank">
+<text x="1460" y="3950" font-size="17" font-weight="600" fill="#1B5689" text-anchor="start" >↗ EASA — Part-66 / Continuing Airworthiness</text>
+</a>
+<text x="80" y="4016" font-size="18" font-weight="600" fill="#425A6C" text-anchor="start" >Ориентир: гражданская авиация, EASA (ЕС). FAA — учебная физика и техника; национальные правила не взаимозаменяемы.</text>
+<text x="80" y="4041" font-size="18" font-weight="400" fill="#425A6C" text-anchor="start" >Стрелки показывают рекомендуемую последовательность. Ветки можно изучать параллельно; 24 месяца не означают получение всех квалификаций.</text>
+<text x="80" y="4066" font-size="17" font-weight="400" fill="#617689" text-anchor="start" >↗ — ссылка на курс/официальный ресурс (иногда на общую библиотеку); · — книга без ссылки. Даты и доступность отдельных материалов могут меняться.</text>
+</svg>
